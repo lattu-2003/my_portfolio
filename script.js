@@ -1,5 +1,5 @@
 // --- Typing Effect ---
-const textArray = ["Penetration Tester", "SOC Analyst", "Security Analyst", "Ethical Hacker"];
+const textArray = ["L1 SOC Analyst", "Security Analyst", "Incident Responder", "Threat Hunter"];
 const typingDelay = 100;
 const erasingDelay = 50;
 const newTextDelay = 2000;
